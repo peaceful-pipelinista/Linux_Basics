@@ -48,9 +48,9 @@ unzip test_dir.zip -d unzipped_dir
 ```
 
 ### Explanation
-*Compressed the directory using zip
-*Created a new directory for extraction
-*Extracted the zip file using unzip
+* Compressed the directory using zip
+* Created a new directory for extraction
+* Extracted the zip file using unzip
 
 ## Task 5: Downloading Files
 
@@ -59,8 +59,8 @@ wget https://example.com/sample.txt
 ```
 
 ### Explanation
-*Downloaded a file from the internet using wget
-*The file was saved in the current directory
+* Downloaded a file from the internet using wget
+* The file was saved in the current directory
 
 ## Task 6: Changing Permissions
 
@@ -70,8 +70,8 @@ chmod 444 secure.txt
 ```
 
 ### Explanation
-*Created a file using touch
-*Changed file permissions to read-only for everyone using chmod
+* Created a file using touch
+* Changed file permissions to read-only for everyone using chmod
 
 ## Task 7: Working with Environment Variables
 
@@ -81,5 +81,5 @@ echo $MY_VAR
 ```
 
 ### Explanation
-*Set a new environment variable using export
-*Verified the variable value using echo
+* Set a new environment variable using export
+* Verified the variable value using echo
